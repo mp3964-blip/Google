@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Search</title>
+</head>
+
+<body style="text-align:center; font-family:Arial; margin-top:100px;">
+
+<h1>Google Search</h1>
+
+<input id="searchBox" type="text" placeholder="Search Google">
+<button onclick="search()">Search</button>
+
+<script>
+function search() {
+var q = document.getElementById("searchBox").value;
+window.open("https://www.google.com/search?q=" + q);
+}
+</script>
+
+</body>
+</html>
